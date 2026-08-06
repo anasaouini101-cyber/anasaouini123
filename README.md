@@ -1,3 +1,4 @@
+---<img width="500" height="281" alt="hacker gif" src="https://github.com/user-attachments/assets/d77ad003-9916-4dec-a6e1-4e393846acde" />
 # anasaouini123*
 <p align="center">
   <img src="hacker.gif" width="900px"/>
@@ -6,7 +7,8 @@
 <h1 align="center">Hi im anas <3</h1>
 <h1 align="center">Welcome to my profile</h1>
 
----<img width="500" height="281" alt="hacker gif" src="https://github.com/user-attachments/assets/d77ad003-9916-4dec-a6e1-4e393846acde" />
+<img width="500" height="274" alt="mmhacker" src="https://github.com/user-attachments/assets/0289a6c1-97b5-4f04-b4fb-b9066128f8c8" />
+" />
 <img align="right" src="https://github.com/user-attachments/assets/d77ad003-9916-4dec-a6e1-4e393846acde" width="200"/>
 
 ### Hi there 👋
@@ -25,7 +27,8 @@ I'm **Anas**, a Security Researcher and aspiring Cybersecurity Specialist. Focus
 <br clear="all"/>
 ---
 
-<img align="right" src="mrrobot.gif" width="160"/>
+<img align="right" src="mrrobot.gif" width="160"/><img width="480" height="480" alt="mrrobot gif" src="https://github.com/user-attachments/assets/bb23339e-7905-4acf-9094-237c9fc55833" />
+
 
 ### 📌 Present Status
 
